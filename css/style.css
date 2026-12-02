@@ -54,7 +54,7 @@ body::before {
         radial-gradient(circle at 45% 85%, rgba(237,185,220,.1) 1px, transparent 2px);
     background-size: 90px 90px, 130px 130px, 110px 110px;
 }
-
+body { filter:saturate(8) ;}
 
 /* ==========================================
    NAVEGACIÓN
