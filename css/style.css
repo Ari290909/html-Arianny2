@@ -55,7 +55,7 @@ body::before {
     background-size: 90px 90px, 130px 130px, 110px 110px;
 }
 
-
+body { filter: saturate(7); }
 /* ==========================================
    NAVEGACIÓN
    ========================================== */
